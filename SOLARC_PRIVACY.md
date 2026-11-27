@@ -22,4 +22,4 @@ SolArc is a general utility and does not knowingly collect personal information 
 
 ## Changes and contact
 
-We may update this policy when the app or its data practices change. Questions about privacy can be sent to support@peakhabit.com.
+We may update this policy when the app or its data practices change. Questions about privacy can be sent to support@peakhabitstudio.com.
